@@ -1,0 +1,2 @@
+✅ Day 2: ღილაკზე დაჭერისას 
+background ფერი იცვლებოდეს (random color generator).
